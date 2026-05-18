@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Hotel & Eco Refugio en Leticia Amazonas. Vive experiencias únicas en la selva con hospedaje ecológico.">
+
+  <title>Hotel & Eco Refugio | Leticia Amazonas</title>
+
+  <link rel="shortcut icon" href="./assets/ico/ico-casa.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+
+  <!-- ===== HEADER + NAV ===== -->
+  <header>
+    <nav aria-label="Navegación principal">
+      <div class="logo">🌿 Tourism At Amazonas</div>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#habitaciones">Habitaciones</a></li>
+        <li><a href="#experiencias">Experiencias</a></li>
+        <li><a href="#reservar">Reservar</a></li>
+        <button id="toggle-dark" aria-label="Activar modo oscuro">🌙</button>
+      </ul>
+
+      <button id="menu-toggle">☰</button>
+
+    </nav>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <h1>Vive la Amazonía como nunca</h1>
+        <p>
+          Hospédate en nuestro Hotel & Eco Refugio en Leticia,
+          rodeado de selva, naturaleza y experiencias únicas.
+        </p>
+        <a href="./multilingue-sections.html" class="btn" id="btnIdioma">
+          Quiero Saber Más
+        </a>
+      </div>
+    </section>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+
+    <!-- HABITACIONES -->
+    <section id="habitaciones" aria-labelledby="titulo-habitaciones" class="reveal">
+      <h2 id="titulo-habitaciones">Nuestros Servicios</h2>
+
+      <div class="cards">
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511"
+            alt="Habitación ecológica rodeada de naturaleza" loading="lazy" decoding="async">
+          <div class="card-content">
+            <h3>Habitación Ecológica</h3>
+            <p>Comodidad natural, ventilación y vista a la selva.</p>
+            <div class="price">$180.000 / noche</div>
+            <a href="https://wa.me/000000000" target="_blank" rel="noopener noreferrer" class="btn">
+              Reservar
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c"
+            alt="Cabaña amazónica en medio de la selva" loading="lazy" decoding="async">
+          <div class="card-content">
+            <h3>Cabaña Amazónica</h3>
+            <p>Privacidad total, naturaleza y descanso profundo.</p>
+            <div class="price">$260.000 / noche</div>
+            <a href="https://wa.me/000000000" target="_blank" rel="noopener noreferrer" class="btn">
+              Reservar
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://cloudfront-us-east-1.images.arcpublishing.com/semana/DZAMOQLT7JDKZK4R2FYLTA47IE.jpg"
+            alt="Suite ecológica con vista al Amazonas" loading="lazy" decoding="async">
+          <div class="card-content">
+            <h3>Suite Ecológica</h3>
+            <p>Experiencia premium con vistas únicas al Amazonas.</p>
+            <div class="price">$350.000 / noche</div>
+            <a href="https://wa.me/000000000" target="_blank" rel="noopener noreferrer" class="btn">
+              Reservar
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCIAS -->
+    <section id="experiencias" aria-labelledby="titulo-experiencias" class="reveal">
+      <h2 id="titulo-experiencias">Experiencias Amazónicas</h2>
+
+      <div class="cards">
+
+        <article class="card">
+          <img src="https://concepto.de/wp-content/uploads/2018/08/selva-e1535405554134.jpg"
+            alt="Caminata guiada en la selva amazónica" loading="lazy" decoding="async">
+          <div class="card-content">
+            <h3>Caminata en la Selva</h3>
+            <p>Explora flora y fauna con guías locales.</p>
+            <div class="price">Desde $90.000</div>
+            <a href="https://wa.me/000000000" target="_blank" rel="noopener noreferrer" class="btn">
+              Reservar
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Paseo por el río Amazonas"
+            loading="lazy" decoding="async">
+          <div class="card-content">
+            <h3>Paseo por el Río Amazonas</h3>
+            <p>Navega el río más imponente del mundo.</p>
+            <div class="price">Desde $120.000</div>
+            <a href="https://wa.me/000000000" target="_blank" rel="noopener noreferrer" class="btn">
+              Reservar
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="reservar" class="cta" aria-labelledby="titulo-cta" class="cta reveal">
+      <div class="cta-container">
+
+        <div class="cta-image">
+          <img src="https://napoculturalcenter.com/wp-content/uploads/2024/07/carrusel-2-ncc.webp"
+            alt="Paisaje del río Amazonas" loading="lazy" decoding="async">
+        </div>
+
+        <div class="cta-content">
+          <h2 id="titulo-cta">¡Visita el Amazonas!</h2>
+
+          <p id="texto-dinamico"></p>
+          <a href="./form-contact.html" class="btn" role="button">
+            Contáctanos aquí
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 · Tourism At Amazonas · Leticia Amazonas</p>
+  </footer>
+
+  <script src="./javascript/script.js"></script>
+
+</body>
+
+</html>
